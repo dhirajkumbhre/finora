@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens: RGB channels so Tailwind opacity modifiers work. */
+:root {
+  --background: 248 250 252; /* #F8FAFC */
+  --foreground: 15 23 42; /* #0F172A */
+  --card: 255 255 255;
+  --muted: 241 245 249;
+  --muted-foreground: 100 116 139; /* #64748B */
+  --border: 226 232 240;
+  --sidebar: 15 23 42; /* #0F172A */
+  --primary: 16 185 129; /* #10B981 accent */
+  --primary-foreground: 15 23 42; /* dark text on emerald: 7:1 contrast (white would be 2.5:1) */
+  --primary-strong: 4 120 87; /* emerald for TEXT on light surfaces, passes AA */
+  --accent: 99 102 241; /* #6366F1 secondary accent */
+  --accent-foreground: 255 255 255;
+  --destructive: 239 68 68; /* #EF4444 */
+  --destructive-strong: 185 28 28; /* red text on light surfaces */
+  --warning: 245 158 11; /* #F59E0B */
+  --warning-strong: 146 64 14;
+}
+
+.dark {
+  --background: 17 24 39; /* #111827 */
+  --foreground: 241 245 249;
+  --card: 31 41 55;
+  --muted: 39 49 66;
+  --muted-foreground: 148 163 184;
+  --border: 55 65 81;
+  --primary-strong: 52 211 153;
+  --destructive-strong: 252 165 165;
+  --warning-strong: 252 211 77;
+}
+
+@layer base {
+  * { @apply border-border; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-background text-foreground font-sans antialiased; }
+  :focus-visible { @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-background; }
+}
+
+@layer utilities {
+  .tabular { font-variant-numeric: tabular-nums; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

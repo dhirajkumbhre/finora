@@ -1,0 +1,19 @@
+rules_version = '2';
+
+// Finora data-access model
+// ------------------------
+// ALL reads and writes of financial data go through the Finora backend, which verifies the
+// Firebase ID token and uses the Firebase Admin SDK. The Admin SDK bypasses these rules, so
+// the browser (Firebase client SDK) never needs direct Firestore access.
+//
+// Therefore the safest production rule set is: deny every client read and write.
+// Even a signed-in user cannot read or modify their own (or anyone else's) documents
+// directly, so every validation, ownership check and business rule in the API is
+// impossible to skip by calling Firestore straight from the browser.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
