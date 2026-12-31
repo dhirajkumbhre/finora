@@ -23,15 +23,15 @@ Add your screenshots to docs/screenshots, then delete this line and the closing 
 ## Screenshots
 
 ![Dashboard](docs/screenshots/Dashboard.png)
-![Dashboard](docs/screenshots/DashboardSlide.png)
+![DashboardSlide](docs/screenshots/DashboardSlide.png)
 ![Transactions](docs/screenshots/Transactions.png)
-![Dashboard](docs/screenshots/Accounts.png)
-![Dashboard](docs/screenshots/Categories.png)
-![Dashboard](docs/screenshots/Budgets.png)
-![Dashboard](docs/screenshots/Savingsgoals.png)
+![Accounts](docs/screenshots/Accounts.png)
+![Categories](docs/screenshots/Categories.png)
+![Budgets](docs/screenshots/Budgets.png)
+![Savingsgoals](docs/screenshots/Savingsgoals.png)
 ![Budgets](docs/screenshots/Recurring.png)
-![Dashboard](docs/screenshots/Reports.png)
-![Dashboard](docs/screenshots/Notifications.png)
+![Reports](docs/screenshots/Reports.png)
+![Notifications](docs/screenshots/Notifications.png)
 
 -->
 
