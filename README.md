@@ -17,8 +17,7 @@ Track your income, expenses, budgets and savings goals in one clean dashboard. F
 - **Reports:** monthly and category reports, budget performance, and CSV export
 - **Settings:** currency, time zone, date format, light/dark theme, notification preferences, and account deletion
 
-<!--
-Add your screenshots to docs/screenshots, then delete this line and the closing line below.
+
 
 ## Screenshots
 
@@ -33,7 +32,7 @@ Add your screenshots to docs/screenshots, then delete this line and the closing 
 ![Reports](Docs/screenshots/Reports.png)
 ![Notifications](Docs/screenshots/Notifications.png)
 
--->
+
 
 ## Tech stack
 
