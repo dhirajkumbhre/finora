@@ -2,7 +2,7 @@
 
 Track your income, expenses, budgets and savings goals in one clean dashboard. Finora is a full-stack web app with Firebase sign-in and a secure REST API.
 
-**Live demo:** https://YOUR-SITE.vercel.app
+**Live demo:** https://finora-by-dhiraj-one.vercel.app/
 *(The API runs on a free Render instance, so the first request after a quiet period can take about 50 seconds.)*
 
 ## Features
